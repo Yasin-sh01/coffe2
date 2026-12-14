@@ -1,0 +1,569 @@
+[
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "اسپرسو سینگل / دبل",
+      "category": "coffee",
+      "price": 68000,
+      "description": "عصاره‌گیری دقیق از دانه‌های ۱۰۰٪ عربیکا با کرمای طلایی و عطر شکلات تلخ و فندق.",
+      "image_url": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=500&q=80",
+      "badge": "پرفروش",
+      "options": [
+        {
+          "label": "نوع شات",
+          "choices": [
+            "دبل شات (استاندارد)",
+            "سینگل شات"
+          ]
+        },
+        {
+          "label": "لاین قهوه",
+          "choices": [
+            "۱۰۰٪ عربیکا",
+            "۷۰/۳۰ (پرکافئین)"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 0
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "آمریکانو",
+      "category": "coffee",
+      "price": 78000,
+      "description": "دبل شات اسپرسو ترکیب‌شده با آب تصفیه‌شده داغ؛ طعمی شفاف، متعادل و دلنشین.",
+      "image_url": "https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "شیر اضافه",
+          "choices": [
+            "بدون شیر",
+            "با کمی شیر گرم"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 1
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "کافه لاته",
+      "category": "coffee",
+      "price": 95000,
+      "description": "ترکیب مخملی اسپرسو دبل و شیر بخار داده شده با فوم لطیف و لاته آرت اختصاصی.",
+      "image_url": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=500&q=80",
+      "badge": "محبوب",
+      "options": [
+        {
+          "label": "نوع شیر",
+          "choices": [
+            "شیر تازه پرچرب",
+            "شیر کم‌چرب",
+            "شیر جو دوسر (+۲۰ ت)"
+          ]
+        },
+        {
+          "label": "سیروپ طعم‌دهنده",
+          "choices": [
+            "بدون سیروپ",
+            "کارامل",
+            "وانیل",
+            "فندق"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 2
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "کاپوچینو کلاسیک",
+      "category": "coffee",
+      "price": 92000,
+      "description": "توازن بی‌نظیر اسپرسو، شیر داغ و فوم غلیظ و ابریشمی با پودر کاکائو.",
+      "image_url": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "پودر روی فوم",
+          "choices": [
+            "پودر کاکائو",
+            "دارچین",
+            "بدون پودر"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 3
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "کافه موکا",
+      "category": "coffee",
+      "price": 108000,
+      "description": "شکلات تلخ دست‌ساز، اسپرسو دبل، شیر بخار داده شده و خامه سبک.",
+      "image_url": "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "خامه",
+          "choices": [
+            "با خامه",
+            "بدون خامه"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 4
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "کارامل ماکیاتو",
+      "category": "coffee",
+      "price": 112000,
+      "description": "شیر مخملی، سیروپ وانیل، اسپرسو و سس کارامل دست‌ساز کوچه باغ.",
+      "image_url": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "میزان شیرینی",
+          "choices": [
+            "استاندارد",
+            "کم‌شیرین"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 5
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "قهوه دمی (V60)",
+      "category": "coffee",
+      "price": 118000,
+      "description": "دم‌آوری دستی با دانه‌های تخصصی اتیوپی یا کلمبیا؛ نت‌های میوه‌ای و گلی شفاف.",
+      "image_url": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=500&q=80",
+      "badge": "تک‌خاستگاه",
+      "options": [
+        {
+          "label": "خاستگاه دانه",
+          "choices": [
+            "اتیوپی (میوه‌ای)",
+            "کلمبیا (شکلاتی)"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 6
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "هات چاکلت کلاسیک",
+      "category": "hot-bar",
+      "price": 105000,
+      "description": "شکلات بلژیکی ذوب‌شده در شیر تازه با بافت غلیظ، گرم و آرامش‌بخش.",
+      "image_url": "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=500&q=80",
+      "badge": "ویژه",
+      "options": [
+        {
+          "label": "تاپینگ",
+          "choices": [
+            "مارشمالو",
+            "ساده"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 7
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "ماسالا لاته",
+      "category": "hot-bar",
+      "price": 98000,
+      "description": "ترکیب ادویه‌های معطر هندی (هل، دارچین، زنجبیل و میخک) با چای سیاه و شیر گرم.",
+      "image_url": "https://images.unsplash.com/photo-1561336313-0bd5e0b27ec8?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "شیرینی",
+          "choices": [
+            "عسل طبیعی",
+            "شکر قهوه‌ای",
+            "بدون شیرین‌کننده"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 8
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "چای مراکشی",
+      "category": "hot-bar",
+      "price": 85000,
+      "description": "چای سبز باروتی دم‌شده با برگ‌های نعنا تازه و عطر دلپذیر بهارنارنج.",
+      "image_url": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "سرو همراه با",
+          "choices": [
+            "نبات زعفرانی",
+            "خرما و گردو"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 9
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "دمنوش آرامش کوچه باغ",
+      "category": "hot-bar",
+      "price": 95000,
+      "description": "ترکیب دست‌چین گل‌گاوزبان، به‌لیمو، بابونه، اسطوخودوس و لیموعمانی.",
+      "image_url": "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&w=500&q=80",
+      "badge": "پیشنهاد سرآشپز",
+      "options": [
+        {
+          "label": "شیرین‌کننده",
+          "choices": [
+            "عسل کوهستان",
+            "نبات"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 10
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "شیر نسکافه کلاسیک",
+      "category": "hot-bar",
+      "price": 88000,
+      "description": "شیر داغ فوم‌گیری شده همراه با قهوه فوری گلد و عطر ملایم وانیل.",
+      "image_url": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "شکر",
+          "choices": [
+            "متوسط",
+            "کم‌شیرین",
+            "بدون شکر"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 11
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "آیس لاته",
+      "category": "cold-bar",
+      "price": 98000,
+      "description": "شیر خنک، تکه‌های یخ کریستالی و دبل شات اسپرسو تازه؛ خنک و انرژی‌بخش.",
+      "image_url": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=500&q=80",
+      "badge": "پرفروش",
+      "options": [
+        {
+          "label": "سیروپ",
+          "choices": [
+            "ساده (بدون سیروپ)",
+            "کارامل",
+            "وانیل"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 12
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "آیس آمریکانو",
+      "category": "cold-bar",
+      "price": 82000,
+      "description": "دبل اسپرسو روی آب سرد و یخ فراوان؛ انتخابی سبک، خالص و بدون کالری.",
+      "image_url": "https://images.unsplash.com/photo-1517959105821-eaf2591984ca?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "میزان یخ",
+          "choices": [
+            "استاندارد",
+            "کم‌یخ"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 13
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "موهیتو کلاسیک کوچه باغ",
+      "category": "cold-bar",
+      "price": 105000,
+      "description": "برگ‌های نعنا تازه باغچه، لیموترش تازه، شربت نیشکر و سودای خنک.",
+      "image_url": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=500&q=80",
+      "badge": "خنک و تازه",
+      "options": [
+        {
+          "label": "طعم",
+          "choices": [
+            "کلاسیک نعنا لیمو",
+            "توت‌فرنگی"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 14
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "لیموناد نعنا",
+      "category": "cold-bar",
+      "price": 92000,
+      "description": "عصاره طبیعی لیموترش تازه ترکیب‌شده با پوره نعنا و یخ خرد شده.",
+      "image_url": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [],
+      "is_available": true,
+      "sort_order": 15
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "شیک نوتلا و فندق",
+      "category": "cold-bar",
+      "price": 135000,
+      "description": "بستنی وانیلی درجه یک، شکلات نوتلا اصیل و فندق بو داده آسیاب‌شده.",
+      "image_url": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=500&q=80",
+      "badge": "پرطرفدار",
+      "options": [],
+      "is_available": true,
+      "sort_order": 16
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "اسموتی توت‌فرنگی و پسته",
+      "category": "cold-bar",
+      "price": 125000,
+      "description": "توت‌فرنگی تازه، یخ پودر شده و مغز پسته سبز؛ طعمی به یاد ماندنی.",
+      "image_url": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [],
+      "is_available": true,
+      "sort_order": 17
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "آب معدنی کوهستانی",
+      "category": "chilled",
+      "price": 18000,
+      "description": "بطری ۵۰۰ میلی‌لیتری آب معدنی خنک و گوارا.",
+      "image_url": "https://images.unsplash.com/photo-1560023907-5f339617ea30?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [],
+      "is_available": true,
+      "sort_order": 18
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "سودا لیمو شیشه‌ای",
+      "category": "chilled",
+      "price": 42000,
+      "description": "نوشیدنی گازدار خنک با طعم طبیعی لیموترش.",
+      "image_url": "https://images.unsplash.com/photo-1527661591475-527312dd65f5?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "سرو",
+          "choices": [
+            "با لیوان یخ و لیمو",
+            "فقط بطری خنک"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 19
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "دلستر کلاسیک / لیمویی",
+      "category": "chilled",
+      "price": 48000,
+      "description": "ماءالشعیر خنک و گازدار در بطری شیشه‌ای.",
+      "image_url": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "طعم",
+          "choices": [
+            "کلاسیک مالت",
+            "لیمویی",
+            "هلو"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 20
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "آبمیوه طبیعی پرتقال",
+      "category": "chilled",
+      "price": 75000,
+      "description": "آب پرتقال تازه آبگیری‌شده روزانه بدون شکر افزوده و مواد نگهدارنده.",
+      "image_url": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=500&q=80",
+      "badge": "۱۰۰٪ طبیعی",
+      "options": [],
+      "is_available": true,
+      "sort_order": 21
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "آیس تی هلو",
+      "category": "chilled",
+      "price": 58000,
+      "description": "چای سرد دم‌آوری شده با عصاره طبیعی هلو؛ سبک و بسیار خنک.",
+      "image_url": "https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [],
+      "is_available": true,
+      "sort_order": 22
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "چیزکیک سن سباستین",
+      "category": "dessert",
+      "price": 138000,
+      "description": "چیزکیک پخته‌شده با بافت فوق‌العاده لطیف و کرمی همراه با سس شکلات بلژیکی گرم.",
+      "image_url": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=500&q=80",
+      "badge": "پرفروش‌ترین دسر",
+      "options": [
+        {
+          "label": "سس همراه",
+          "choices": [
+            "شکلات بلژیکی",
+            "توت‌فرنگی",
+            "ساده"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 23
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "تیرامیسو کلاسیک ایتالیایی",
+      "category": "dessert",
+      "price": 128000,
+      "description": "لایه‌های بیسکویت لیدی‌فینگر آغشته به اسپرسو، پنیر ماسکارپونه و پودر کاکائو.",
+      "image_url": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [],
+      "is_available": true,
+      "sort_order": 24
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "کیک شکلاتی خیس",
+      "category": "dessert",
+      "price": 115000,
+      "description": "کیک شکلاتی غنی و مرطوب با روکش گاناش شکلات تلخ و پودر پسته.",
+      "image_url": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [
+        {
+          "label": "نحوه سرو",
+          "choices": [
+            "گرم شده",
+            "دمای محیط"
+          ]
+        }
+      ],
+      "is_available": true,
+      "sort_order": 25
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "براونی گرم با بستنی وانیل",
+      "category": "dessert",
+      "price": 132000,
+      "description": "براونی شکلاتی گردویی تازه پخت به همراه یک اسکوپ بستنی وانیل سنتی.",
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80",
+      "badge": "ترکیب داغ و سرد",
+      "options": [],
+      "is_available": true,
+      "sort_order": 26
+    }
+  },
+  {
+    "model": "menu.product",
+    "fields": {
+      "name": "باقلوا استانبولی پسته",
+      "category": "dessert",
+      "price": 110000,
+      "description": "سه‌تکه باقلوای ترد و کره حیوانی با مغز پسته سبز اعلا؛ عالی در کنار چای یا اسپرسو.",
+      "image_url": "https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=500&q=80",
+      "badge": "",
+      "options": [],
+      "is_available": true,
+      "sort_order": 27
+    }
+  }
+]

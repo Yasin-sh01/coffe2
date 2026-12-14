@@ -1,0 +1,82 @@
+
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #f5f1eb;
+            color: #34291f;
+            -webkit-tap-highlight-color: transparent;
+            overflow-x: hidden;
+        }
+
+        .text-amber-50 {
+            color: #34291f !important;
+        }
+
+        .text-stone-200 {
+            color: #51463b !important;
+        }
+        .text-stone-300 {
+            color: #5e5145 !important;
+        }
+        .text-stone-400 {
+            color: #76695d !important;
+        }
+        .text-stone-500,
+        .text-stone-600 {
+            color: #897a6d !important;
+        }
+
+        .placeholder-stone-500::placeholder,
+        .placeholder-stone-600::placeholder {
+            color: #897a6d !important;
+            opacity: 1;
+        }
+
+        [class~="bg-white/5"] {
+            background-color: rgba(73, 52, 33, 0.045) !important;
+        }
+        [class~="bg-white/10"] {
+            background-color: rgba(73, 52, 33, 0.075) !important;
+        }
+        [class~="border-white/5"] {
+            border-color: rgba(73, 52, 33, 0.08) !important;
+        }
+        [class~="border-white/10"] {
+            border-color: rgba(73, 52, 33, 0.12) !important;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .glass-panel {
+            background: rgba(255, 253, 250, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(169, 110, 61, 0.18);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, #fffdfa, #f8f3ec);
+            border: 1px solid rgba(169, 110, 61, 0.16);
+            box-shadow: 0 8px 24px -8px rgba(67, 45, 27, 0.2);
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100%); opacity: 0.5; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        .animate-slide-up {
+            animation: slideUp 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
